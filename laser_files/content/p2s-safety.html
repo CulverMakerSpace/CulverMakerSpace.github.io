@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
@@ -23,27 +24,41 @@
 <h3>Keep the Machine Clean</h3><p>Small pieces of wood, paper, acrylic, and other debris can accumulate underneath the cutting area. These scraps can ignite during later jobs. Remove your stock, finished parts, and loose debris when you are finished.</p>
 <h3>Never Bypass Safety Systems</h3><p>Never defeat the lid interlock, sensors, enclosure, emergency stop, or any other safety system. Do not operate the machine with panels removed or attempt repairs yourself.</p>
 <h3>Before Every Job</h3><ol><li>Confirm that the material is approved.</li><li>Make sure the material is lying securely in the machine.</li><li>Confirm the correct material and settings are selected.</li><li>Make sure the exhaust system is operating.</li><li>Check that the machine is free from excessive debris.</li><li>Know where the emergency stop and fire extinguisher are located.</li><li>Be prepared to remain with the machine for the entire job.</li></ol>
-<section class="quick-check" data-lesson-id="p2s-safety">
-<h2>Quick Check</h2>
-<p class="quick-check-intro">Answer all questions correctly to mark this page complete.</p>
-<div class="quiz-question" data-correct="C">
-<p>1. You find a sheet of plastic in the makerspace, but you do not know what type it is. What should you do?</p>
-<button data-answer="A" type="button">Use a low-power test engraving</button>
-<button data-answer="B" type="button">Cut it if it looks similar to acrylic</button>
-<button data-answer="C" type="button">Do not process it until the material has been identified and approved</button>
-<p aria-live="polite" class="feedback"></p></div>
-<div class="quiz-question" data-correct="A">
-<p>2. What should you do if the material develops a sustained flame?</p>
-<button data-answer="A" type="button">Stop the machine immediately and follow the makerspace fire procedure</button>
-<button data-answer="B" type="button">Wait to see if it goes out on its own</button>
-<button data-answer="C" type="button">Open the lid and blow on it while the laser continues running</button>
-<p aria-live="polite" class="feedback"></p></div>
-</section>
+<section class="quick-check" data-lesson-id="p2s-safety"><h2>Quick Check</h2><p class="quick-check-intro">Answer all questions correctly to mark this page complete.</p><script class="lesson-questions" type="application/json">{
+  "questions": [
+    {
+      "prompt": "You find a sheet of plastic in the makerspace, but you do not know what type it is. What should you do?",
+      "options": [
+        {
+          "text": "Use a low-power test engraving"
+        },
+        {
+          "text": "Cut it if it looks similar to acrylic"
+        },
+        {
+          "text": "Do not process it until the material has been identified and approved"
+        }
+      ],
+      "correct": 2
+    },
+    {
+      "prompt": "What should you do if the material develops a sustained flame?",
+      "options": [
+        {
+          "text": "Stop the machine immediately and follow the makerspace fire procedure"
+        },
+        {
+          "text": "Wait to see if it goes out on its own"
+        },
+        {
+          "text": "Open the lid and blow on it while the laser continues running"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}</script></section>
 </main>
-<div class="image-overlay" id="overlay"><img id="overlay-img" src="" alt="Expanded lesson image"/></div>
-<script>
-const overlay=document.getElementById("overlay");const overlayImg=document.getElementById("overlay-img");document.querySelectorAll("img").forEach(img=>{img.addEventListener("click",()=>{overlayImg.src=img.src;overlay.classList.add("active");});});overlay.addEventListener("click",()=>overlay.classList.remove("active"));
-</script>
-<script src="../../printer_files/js/quiz-handler.js"></script>
-</body>
+<div class="image-overlay" id="overlay"><img alt="Expanded lesson image" id="overlay-img" src=""/></div>
+<script src="../../js/image-viewer.js"></script><script src="../../js/quiz-handler.js"></script><script src="../../js/lesson-height.js"></script></body>
 </html>

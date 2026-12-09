@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
@@ -22,27 +23,41 @@
 <h3>Duplicate Lines</h3><p>One of the most common problems in laser-cut files is <strong>duplicate geometry</strong>. Two identical vector lines can occupy exactly the same location and appear to be a single line on the screen. The laser, however, may process both lines and travel over the same location twice.</p>
 <p>This increases processing time and can cause unnecessary burning or heating. Always inspect imported designs for duplicate geometry.</p>
 <h3>Assign Operations Intentionally</h3><p>Every object in the design should have a purpose. Before processing the job, ask whether each object should be cut, scored, or engraved. Do not rely only on how the design looks on screen; check the operation assigned to each object.</p>
-<section class="quick-check" data-lesson-id="laser-design-artwork">
-<h2>Quick Check</h2>
-<p class="quick-check-intro">Answer all questions correctly to mark this page complete.</p>
-<div class="quiz-question" data-correct="B">
-<p>1. What is a common risk of duplicate vector lines?</p>
-<button data-answer="A" type="button">The camera stops working</button>
-<button data-answer="B" type="button">The laser may process the same path more than once</button>
-<button data-answer="C" type="button">The file automatically becomes a bitmap</button>
-<p aria-live="polite" class="feedback"></p></div>
-<div class="quiz-question" data-correct="A">
-<p>2. Which file type is generally most useful for a precisely dimensioned cutting path?</p>
-<button data-answer="A" type="button">A vector file such as SVG or DXF</button>
-<button data-answer="B" type="button">A low-resolution photograph</button>
-<button data-answer="C" type="button">An audio file</button>
-<p aria-live="polite" class="feedback"></p></div>
-</section>
+<section class="quick-check" data-lesson-id="laser-design-artwork"><h2>Quick Check</h2><p class="quick-check-intro">Answer all questions correctly to mark this page complete.</p><script class="lesson-questions" type="application/json">{
+  "questions": [
+    {
+      "prompt": "What is a common risk of duplicate vector lines?",
+      "options": [
+        {
+          "text": "The camera stops working"
+        },
+        {
+          "text": "The laser may process the same path more than once"
+        },
+        {
+          "text": "The file automatically becomes a bitmap"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "Which file type is generally most useful for a precisely dimensioned cutting path?",
+      "options": [
+        {
+          "text": "A vector file such as SVG or DXF"
+        },
+        {
+          "text": "A low-resolution photograph"
+        },
+        {
+          "text": "An audio file"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}</script></section>
 </main>
-<div class="image-overlay" id="overlay"><img id="overlay-img" src="" alt="Expanded lesson image"/></div>
-<script>
-const overlay=document.getElementById("overlay");const overlayImg=document.getElementById("overlay-img");document.querySelectorAll("img").forEach(img=>{img.addEventListener("click",()=>{overlayImg.src=img.src;overlay.classList.add("active");});});overlay.addEventListener("click",()=>overlay.classList.remove("active"));
-</script>
-<script src="../../printer_files/js/quiz-handler.js"></script>
-</body>
+<div class="image-overlay" id="overlay"><img alt="Expanded lesson image" id="overlay-img" src=""/></div>
+<script src="../../js/image-viewer.js"></script><script src="../../js/quiz-handler.js"></script><script src="../../js/lesson-height.js"></script></body>
 </html>

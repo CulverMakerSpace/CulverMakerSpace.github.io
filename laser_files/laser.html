@@ -1,329 +1,73 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Laser Cutter | Pigott Center Training</title>
-  <link rel="stylesheet" href="../styles.css">
-  <link rel="icon" type="image/png" href="../images/favicon.png">
+<meta charset="utf-8"/>
+<title>Laser Cutter | Pigott Center Training</title>
+<link href="../styles.css?v=scroll-20261119b" rel="stylesheet"/>
+<link href="../images/favicon.png" rel="icon" type="image/png"/>
 </head>
-<body>
-  <div class="layout">
-    <aside class="sidebar">
-      <a class="logo" href="../index.html"><img src="../images/pigott_logo.png" alt=""></a>
+<body data-course="laser">
+<div class="layout">
+<aside class="sidebar">
+<a class="logo" href="../index.html"><img alt="" src="../images/pigott_logo.png"/></a>
+<div class="sidebar-content">
+<h2>Training Progress</h2>
+<div class="progress" id="laser-progress">0%</div>
+<div class="line"></div>
+<a class="side-link active" data-lesson-id="laser-overview" href="#" onclick="loadLesson('content/laser-overview.html', this); return false;">
+<img alt="" class="side-icon" src="../images/laser.png"/>
+<span>Laser Cutter<br/><small id="laser-section-progress">0% complete</small></span>
+</a>
+<details class="side-section" data-section="studio" open="">
+<summary>xTool Studio</summary>
+<a data-lesson-id="xtool-studio-introduction" href="#" onclick="loadLesson('content/xtool-studio-introduction.html', this); return false;">Introduction</a>
+<a data-lesson-id="xtool-studio-initial-setup" href="#" onclick="loadLesson('content/xtool-studio-initial-setup.html', this); return false;">Initial Setup</a>
+<a data-lesson-id="xtool-studio-basic-workflow" href="#" onclick="loadLesson('content/xtool-studio-basic-workflow.html', this); return false;">Basic Workflow</a>
+<a data-lesson-id="xtool-studio-left-toolbar" href="#" onclick="loadLesson('content/xtool-studio-left-toolbar.html', this); return false;">Left Toolbar</a>
+<a data-lesson-id="xtool-studio-right-panel" href="#" onclick="loadLesson('content/xtool-studio-right-panel.html', this); return false;">Right Panel</a>
+</details>
+<details class="side-section" data-section="p2s">
+<summary>P2S Cutter and Engraver</summary>
+<a data-lesson-id="p2s-introduction" href="#" onclick="loadLesson('content/p2s-introduction.html', this); return false;">Introduction</a>
+<a data-lesson-id="p2s-main-components" href="#" onclick="loadLesson('content/p2s-main-components.html', this); return false;">Main Components</a>
+<a data-lesson-id="p2s-safety" href="#" onclick="loadLesson('content/p2s-safety.html', this); return false;">Safety</a>
+<a data-lesson-id="p2s-flat-stock" href="#" onclick="loadLesson('content/p2s-flat-stock.html', this); return false;">Completing a Job on Flat Stock</a>
+<a data-lesson-id="p2s-round-stock" href="#" onclick="loadLesson('content/p2s-round-stock.html', this); return false;">Completing a Job on Round Stock</a>
+</details>
+<details class="side-section" data-section="design">
+<summary>Design for Laser Cutting</summary>
+<a data-lesson-id="laser-design-introduction" href="#" onclick="loadLesson('content/laser-design-introduction.html', this); return false;">Introduction</a>
+<a data-lesson-id="laser-design-kerf" href="#" onclick="loadLesson('content/laser-design-kerf.html', this); return false;">Kerf and Dimensional Accuracy</a>
+<a data-lesson-id="laser-design-joints" href="#" onclick="loadLesson('content/laser-design-joints.html', this); return false;">Material Thickness and Joint Design</a>
+<a data-lesson-id="laser-design-artwork" href="#" onclick="loadLesson('content/laser-design-artwork.html', this); return false;">Preparing Designs for the Laser</a>
+</details>
+</div>
+</aside>
+<main class="main">
+<header class="header">
+<h1>Culver Academies Makerspace</h1>
+<p>Learn. Create. Innovate.</p>
+<nav class="top-nav">
+<a class="button" href="../index.html"><img alt="" class="button-icon" src="../images/home.png"/><span>Home</span></a>
+<a class="button" href="../cad_files/cad.html"><img alt="" class="button-icon" src="../images/cad.png"/><span>CAD</span></a>
+<a class="button" href="../printer_files/printer.html"><img alt="" class="button-icon" src="../images/printer.png"/><span>3D Printer</span></a>
+<a class="button active" href="../laser_files/laser.html"><img alt="" class="button-icon" src="../images/laser.png"/><span>Laser Engraver</span></a>
+<a class="button" href="../vinyl_files/vinyl.html"><img alt="" class="button-icon" src="../images/vinyl.png"/><span>Vinyl Cutter</span></a>
+</nav>
+</header>
+<section class="card content" id="content-area">
+<iframe class="lesson-frame" id="lesson-frame" src="content/laser-overview.html" title="Lesson content" scrolling="no"></iframe>
+</section>
+<footer class="card contact">
+<img alt="" class="mail-icon" src="../images/mail.png"/>
+<div>
+<h2>Have questions?</h2>
+<p>Please contact Mr. Fender: <a href="mailto:joshua.fender@culver.org">joshua.fender@culver.org</a></p>
+</div>
+</footer>
+</main>
+</div>
 
-      <div class="sidebar-content">
-        <h2>Training Progress</h2>
-        <div class="progress" id="laser-progress">0%</div>
-        <div class="line"></div>
-
-        <a class="side-link active" href="#" data-lesson-id="laser-overview"
-           onclick="loadLesson('content/laser-overview.html', this); return false;">
-          <img src="../images/laser.png" class="side-icon" alt="">
-          <span>Laser Cutter<br><small id="laser-section-progress">0% complete</small></span>
-        </a>
-
-        <details class="side-section" data-section="studio" open>
-          <summary>xTool Studio</summary>
-          <a href="#" data-lesson-id="xtool-studio-introduction" onclick="loadLesson('content/xtool-studio-introduction.html', this); return false;">Introduction</a>
-          <a href="#" data-lesson-id="xtool-studio-initial-setup" onclick="loadLesson('content/xtool-studio-initial-setup.html', this); return false;">Initial Setup</a>
-          <a href="#" data-lesson-id="xtool-studio-basic-workflow" onclick="loadLesson('content/xtool-studio-basic-workflow.html', this); return false;">Basic Workflow</a>
-          <a href="#" data-lesson-id="xtool-studio-left-toolbar" onclick="loadLesson('content/xtool-studio-left-toolbar.html', this); return false;">Left Toolbar</a>
-          <a href="#" data-lesson-id="xtool-studio-right-panel" onclick="loadLesson('content/xtool-studio-right-panel.html', this); return false;">Right Panel</a>
-        </details>
-
-        <details class="side-section" data-section="p2s">
-          <summary>P2S Cutter and Engraver</summary>
-          <a href="#" data-lesson-id="p2s-introduction" onclick="loadLesson('content/p2s-introduction.html', this); return false;">Introduction</a>
-          <a href="#" data-lesson-id="p2s-main-components" onclick="loadLesson('content/p2s-main-components.html', this); return false;">Main Components</a>
-          <a href="#" data-lesson-id="p2s-safety" onclick="loadLesson('content/p2s-safety.html', this); return false;">Safety</a>
-          <a href="#" data-lesson-id="p2s-flat-stock" onclick="loadLesson('content/p2s-flat-stock.html', this); return false;">Completing a Job on Flat Stock</a>
-          <a href="#" data-lesson-id="p2s-round-stock" onclick="loadLesson('content/p2s-round-stock.html', this); return false;">Completing a Job on Round Stock</a>
-        </details>
-
-        <details class="side-section" data-section="design">
-          <summary>Design for Laser Cutting</summary>
-          <a href="#" data-lesson-id="laser-design-introduction" onclick="loadLesson('content/laser-design-introduction.html', this); return false;">Introduction</a>
-          <a href="#" data-lesson-id="laser-design-kerf" onclick="loadLesson('content/laser-design-kerf.html', this); return false;">Kerf and Dimensional Accuracy</a>
-          <a href="#" data-lesson-id="laser-design-joints" onclick="loadLesson('content/laser-design-joints.html', this); return false;">Material Thickness and Joint Design</a>
-          <a href="#" data-lesson-id="laser-design-artwork" onclick="loadLesson('content/laser-design-artwork.html', this); return false;">Preparing Designs for the Laser</a>
-        </details>
-      </div>
-    </aside>
-
-    <main class="main">
-      <header class="header">
-        <h1>Culver Academies Makerspace</h1>
-        <p>Learn. Create. Innovate.</p>
-        <nav class="top-nav">
-          <a class="button" href="../index.html"><img src="../images/home.png" class="button-icon" alt=""><span>Home</span></a>
-          <a class="button" href="../cad_files/cad.html"><img src="../images/cad.png" class="button-icon" alt=""><span>CAD</span></a>
-          <a class="button" href="../printer_files/printer.html"><img src="../images/printer.png" class="button-icon" alt=""><span>3D Printer</span></a>
-          <a class="button active" href="../laser_files/laser.html"><img src="../images/laser.png" class="button-icon" alt=""><span>Laser Engraver</span></a>
-          <a class="button" href="../vinyl_files/vinyl.html"><img src="../images/vinyl.png" class="button-icon" alt=""><span>Vinyl Cutter</span></a>
-        </nav>
-      </header>
-
-      <section class="card content" id="content-area">
-        <iframe id="lesson-frame" class="lesson-frame" src="content/laser-overview.html" title="Lesson content"></iframe>
-      </section>
-
-      <footer class="card contact">
-        <img src="../images/mail.png" class="mail-icon" alt="">
-        <div>
-          <h2>Have questions?</h2>
-          <p>Please contact Mr. Fender: <a href="mailto:joshua.fender@culver.org">joshua.fender@culver.org</a></p>
-        </div>
-      </footer>
-    </main>
-  </div>
-
-  <script>
-  (function () {
-    const SECTION_LESSONS = {
-      overview: ["laser-overview"],
-      studio: [
-        "xtool-studio-introduction",
-        "xtool-studio-initial-setup",
-        "xtool-studio-basic-workflow",
-        "xtool-studio-left-toolbar",
-        "xtool-studio-right-panel"
-      ],
-      p2s: [
-        "p2s-introduction",
-        "p2s-main-components",
-        "p2s-safety",
-        "p2s-flat-stock",
-        "p2s-round-stock"
-      ],
-      design: [
-        "laser-design-introduction",
-        "laser-design-kerf",
-        "laser-design-joints",
-        "laser-design-artwork"
-      ]
-    };
-
-    const LASER_LESSONS = Object.values(SECTION_LESSONS).flat();
-    let currentLessonId = "laser-overview";
-    let iframeResizeObserver = null;
-    let iframeMutationObserver = null;
-    let iframeResizeTimer = null;
-
-    function getCompletedPages() {
-      try {
-        return JSON.parse(localStorage.getItem("completedPages")) || [];
-      } catch (error) {
-        return [];
-      }
-    }
-
-    function saveCompletedPages(completedPages) {
-      localStorage.setItem("completedPages", JSON.stringify(completedPages));
-    }
-
-    function isLessonComplete(lessonId) {
-      return getCompletedPages().includes(lessonId);
-    }
-
-    function getPercentComplete(lessonList) {
-      if (!lessonList || lessonList.length === 0) return 0;
-      const completed = getCompletedPages();
-      const completeCount = lessonList.filter(id => completed.includes(id)).length;
-      return Math.round((completeCount / lessonList.length) * 100);
-    }
-
-    function isSectionComplete(sectionKey) {
-      const lessons = SECTION_LESSONS[sectionKey] || [];
-      return lessons.length > 0 && lessons.every(isLessonComplete);
-    }
-
-    function updateLaserProgress() {
-      const percent = getPercentComplete(LASER_LESSONS);
-      const progress = document.getElementById("laser-progress");
-      const sectionProgress = document.getElementById("laser-section-progress");
-
-      if (progress) progress.textContent = `${percent}%`;
-      if (sectionProgress) sectionProgress.textContent = `${percent}% complete`;
-
-      document.querySelectorAll("[data-lesson-id]").forEach(link => {
-        link.classList.toggle("complete", isLessonComplete(link.dataset.lessonId));
-      });
-
-      document.querySelectorAll("[data-section]").forEach(section => {
-        section.classList.toggle("complete", isSectionComplete(section.dataset.section));
-      });
-    }
-
-    function markLessonComplete(lessonId) {
-      if (!lessonId) return;
-      const completed = getCompletedPages();
-      if (!completed.includes(lessonId)) {
-        completed.push(lessonId);
-        saveCompletedPages(completed);
-      }
-      updateLaserProgress();
-    }
-
-    function clearLessonComplete(lessonId) {
-      saveCompletedPages(getCompletedPages().filter(id => id !== lessonId));
-      updateLaserProgress();
-    }
-
-    function lessonIdFromPath(filePath) {
-      return filePath.split("/").pop().replace(".html", "");
-    }
-
-    function setActiveLessonLink(filePath, clickedLink) {
-      document.querySelectorAll(".side-link, .side-section a").forEach(link => {
-        link.classList.remove("active");
-      });
-
-      const lessonId = lessonIdFromPath(filePath);
-      const linkToActivate = clickedLink || document.querySelector(`[data-lesson-id="${lessonId}"]`);
-      if (linkToActivate) {
-        linkToActivate.classList.add("active");
-        const parentSection = linkToActivate.closest("details");
-        if (parentSection) parentSection.open = true;
-      }
-    }
-
-    function loadLesson(filePath, clickedLink) {
-      const frame = document.getElementById("lesson-frame");
-      if (frame) frame.src = filePath;
-
-      localStorage.setItem("lastLaserLesson", filePath);
-      currentLessonId = lessonIdFromPath(filePath);
-      setActiveLessonLink(filePath, clickedLink);
-      updateLaserProgress();
-      queueLessonFrameResize();
-    }
-
-    function queueLessonFrameResize() {
-      clearTimeout(iframeResizeTimer);
-      iframeResizeTimer = setTimeout(resizeLessonFrame, 50);
-    }
-
-    function getLessonContentHeight(doc) {
-      const body = doc.body;
-      if (!body) return 0;
-      const bodyTop = body.getBoundingClientRect().top;
-      let bottom = 0;
-
-      Array.from(body.children).forEach(child => {
-        const rect = child.getBoundingClientRect();
-        const styles = doc.defaultView.getComputedStyle(child);
-        const marginBottom = parseFloat(styles.marginBottom) || 0;
-        bottom = Math.max(bottom, rect.bottom - bodyTop + marginBottom);
-      });
-
-      if (bottom === 0) bottom = Math.max(body.scrollHeight, body.offsetHeight);
-
-      const bodyStyles = doc.defaultView.getComputedStyle(body);
-      const paddingTop = parseFloat(bodyStyles.paddingTop) || 0;
-      const paddingBottom = parseFloat(bodyStyles.paddingBottom) || 0;
-      return Math.ceil(bottom + paddingTop + paddingBottom + 2);
-    }
-
-    function resizeLessonFrame() {
-      const frame = document.getElementById("lesson-frame");
-      if (!frame) return;
-
-      const scroller = document.scrollingElement || document.documentElement || document.body;
-      const savedScrollTop = scroller ? scroller.scrollTop : window.scrollY;
-
-      try {
-        const doc = frame.contentDocument || frame.contentWindow.document;
-        if (!doc || !doc.body) return;
-
-        frame.style.height = "0px";
-        const safeHeight = Math.max(getLessonContentHeight(doc), 420);
-        frame.style.height = `${safeHeight}px`;
-
-        requestAnimationFrame(() => {
-          if (scroller) scroller.scrollTop = savedScrollTop;
-          window.scrollTo({ top: savedScrollTop, left: 0, behavior: "auto" });
-        });
-      } catch (error) {
-        frame.style.height = "900px";
-      }
-    }
-
-    function prepareLessonFrameResize() {
-      const frame = document.getElementById("lesson-frame");
-      if (!frame) return;
-
-      try {
-        const doc = frame.contentDocument || frame.contentWindow.document;
-        if (!doc || !doc.body) return;
-
-        doc.documentElement.style.overflow = "hidden";
-        doc.body.style.overflow = "hidden";
-        doc.body.style.minHeight = "0";
-        doc.body.style.height = "auto";
-
-        if (iframeResizeObserver) iframeResizeObserver.disconnect();
-        if (iframeMutationObserver) iframeMutationObserver.disconnect();
-
-        iframeResizeObserver = new ResizeObserver(queueLessonFrameResize);
-        iframeResizeObserver.observe(doc.body);
-        Array.from(doc.body.children).forEach(child => iframeResizeObserver.observe(child));
-
-        iframeMutationObserver = new MutationObserver(queueLessonFrameResize);
-        iframeMutationObserver.observe(doc.body, {
-          childList: true,
-          subtree: true,
-          attributes: true,
-          characterData: true
-        });
-
-        doc.querySelectorAll("img").forEach(img => {
-          img.addEventListener("load", queueLessonFrameResize);
-          img.addEventListener("error", queueLessonFrameResize);
-        });
-
-        doc.querySelectorAll("video").forEach(video => {
-          video.addEventListener("loadedmetadata", queueLessonFrameResize);
-          video.addEventListener("loadeddata", queueLessonFrameResize);
-          video.addEventListener("canplay", queueLessonFrameResize);
-        });
-
-        if (doc.fonts && doc.fonts.ready) doc.fonts.ready.then(queueLessonFrameResize);
-      } catch (error) {
-        // Keep the default iframe behavior if access is blocked.
-      }
-
-      requestAnimationFrame(resizeLessonFrame);
-      setTimeout(resizeLessonFrame, 100);
-      setTimeout(resizeLessonFrame, 350);
-      setTimeout(resizeLessonFrame, 900);
-    }
-
-    window.loadLesson = loadLesson;
-    window.markLessonComplete = markLessonComplete;
-    window.clearLessonComplete = clearLessonComplete;
-    window.TrainingProgress = {
-      markLessonComplete,
-      clearLessonComplete,
-      updateLaserProgress,
-      isLessonComplete,
-      getCompletedPages
-    };
-
-    window.addEventListener("DOMContentLoaded", () => {
-      const frame = document.getElementById("lesson-frame");
-      if (!frame) return;
-
-      frame.setAttribute("scrolling", "no");
-      frame.addEventListener("load", prepareLessonFrameResize);
-      window.addEventListener("resize", queueLessonFrameResize);
-
-      const savedLesson = localStorage.getItem("lastLaserLesson") || "content/laser-overview.html";
-      frame.src = savedLesson;
-      currentLessonId = lessonIdFromPath(savedLesson);
-      setActiveLessonLink(savedLesson, null);
-      updateLaserProgress();
-    });
-  })();
-  </script>
-</body>
+<script src="../js/course-config.js"></script><script src="../js/progress-tracker.js"></script><script src="../js/iframe-resizer.js?v=scroll-20261119b"></script><script src="../js/lesson-loader.js"></script></body>
 </html>

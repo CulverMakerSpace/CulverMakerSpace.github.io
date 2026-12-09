@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
@@ -24,21 +25,26 @@
 <p>Power and speed work together. For beginning users, established material presets are usually a better choice than changing these values independently.</p>
 <h3>Passes</h3><p>Some operations can be repeated multiple times. Additional passes allow the laser to travel over the same path again, but also increase processing time and heat. Do not add passes simply because a cut failed; an incorrect material, poor setup, or another issue may be the actual cause.</p>
 <h3>Process</h3><p>The <strong>Process</strong> button takes you to the final processing preview. Always inspect this preview before starting the machine.</p>
-<section class="quick-check" data-lesson-id="xtool-studio-right-panel">
-<h2>Quick Check</h2>
-<p class="quick-check-intro">Answer all questions correctly to mark this page complete.</p>
-<div class="quiz-question" data-correct="B">
-<p>1. If a cut does not go completely through the material, what is the best first response?</p>
-<button data-answer="A" type="button">Immediately double the number of passes</button>
-<button data-answer="B" type="button">Check the material, setup, focus/measurement, and settings before changing anything</button>
-<button data-answer="C" type="button">Run the same job repeatedly until it cuts through</button>
-<p aria-live="polite" class="feedback"></p></div>
-</section>
+<section class="quick-check" data-lesson-id="xtool-studio-right-panel"><h2>Quick Check</h2><p class="quick-check-intro">Answer all questions correctly to mark this page complete.</p><script class="lesson-questions" type="application/json">{
+  "questions": [
+    {
+      "prompt": "If a cut does not go completely through the material, what is the best first response?",
+      "options": [
+        {
+          "text": "Immediately double the number of passes"
+        },
+        {
+          "text": "Check the material, setup, focus/measurement, and settings before changing anything"
+        },
+        {
+          "text": "Run the same job repeatedly until it cuts through"
+        }
+      ],
+      "correct": 1
+    }
+  ]
+}</script></section>
 </main>
-<div class="image-overlay" id="overlay"><img id="overlay-img" src="" alt="Expanded lesson image"/></div>
-<script>
-const overlay=document.getElementById("overlay");const overlayImg=document.getElementById("overlay-img");document.querySelectorAll("img").forEach(img=>{img.addEventListener("click",()=>{overlayImg.src=img.src;overlay.classList.add("active");});});overlay.addEventListener("click",()=>overlay.classList.remove("active"));
-</script>
-<script src="../../printer_files/js/quiz-handler.js"></script>
-</body>
+<div class="image-overlay" id="overlay"><img alt="Expanded lesson image" id="overlay-img" src=""/></div>
+<script src="../../js/image-viewer.js"></script><script src="../../js/quiz-handler.js"></script><script src="../../js/lesson-height.js"></script></body>
 </html>
