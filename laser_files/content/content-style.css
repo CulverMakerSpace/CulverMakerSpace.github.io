@@ -230,3 +230,20 @@ a:active {
 .quiz-question button.correct:disabled { opacity: 1; }
 .quiz-option-image { width: auto !important; height: 64px; max-width: 150px; object-fit: contain; margin: 0 !important; cursor: default; }
 .quiz-previously-complete { font-size: 15px; font-style: italic; }
+
+/* Lesson media placeholders and emphasized terminology */
+.media-placeholder {
+  margin: 24px auto;
+  padding: 24px;
+  border: 2px dashed #b8aaa6;
+  border-radius: 12px;
+  background: #faf7f6;
+  color: #6a625e;
+  text-align: center;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.lesson-content strong {
+  color: #4b403c;
+}
