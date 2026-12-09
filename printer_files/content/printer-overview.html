@@ -1,19 +1,17 @@
 <!DOCTYPE html>
 
 <html lang="en">
-  <head>
-    <meta charset="utf-8"/>
-    <link href="content-style.css" rel="stylesheet"/>
-    <title>Printer Overview</title>
-  </head>
-
-  <body>
-    <main class="lesson-content">
-      <h2>3D Printering Training</h2>
-      <img alt="3D printed examples" src="../images/3d_printed_parts.png"/>
-      
-      <h3>Introduction to 3D Printing</h3>
-      <p>
+<head>
+<meta charset="utf-8"/>
+<link href="content-style.css" rel="stylesheet"/>
+<title>Printer Overview</title>
+</head>
+<body>
+<main class="lesson-content">
+<h2>3D Printing Training</h2>
+<img alt="3D printed examples" src="../images/3d_printed_parts.png"/>
+<h3>Introduction to 3D Printing</h3>
+<p>
         3D printing is a manufacturing process that creates physical objects by 
         building them layer by layer from a digital model. Instead of cutting 
         material away like traditional manufacturing, 3D printing adds material 
@@ -28,9 +26,8 @@
         object. As each layer cools and solidifies, the next layer is added on 
         top until the print is complete.
       </p>
-
-      <h3>Training Preview</h3>
-      <p>
+<h3>Training Preview</h3>
+<p>
         In this unit, you will be introduced to the <strong>Prusa MK4S 3D 
         Printer</strong>, a high-quality FDM printer used in the makerspace. You 
         will learn how this machine operates and how to safely prepare it for 
@@ -43,28 +40,26 @@
         success of a print. Throughout this lesson, you will start to learn how 
         to design parts that are both functional and printable.
       </p>
-
-      <section class="quick-check" data-lesson-id="printer-overview">
-        <h2>Quick Check</h2>
-        <p class="quick-check-intro">Answer all questions correctly to mark this page complete.</p>
-        <div class="quiz-question" data-correct="A">
-          <p>1. Have you read through this lesson and reviewed the important information?</p>
-          <button data-answer="A" type="button">Yes, I have reviewed this page.</button>
-          <button data-answer="B" type="button">No, I have not reviewed it yet.</button>
-          <button data-answer="C" type="button">I am not sure.</button>
-          <p aria-live="polite" class="feedback"></p>
-        </div>
-      </section>
-    </main>
-    
-    <div class="image-overlay" id="overlay"><img id="overlay-img" src=""/></div>
-    <script>
-      const overlay=document.getElementById("overlay");
-      const overlayImg=document.getElementById("overlay-img");
-      document.querySelectorAll("img").forEach(img=>{img.addEventListener
-        ("click",()=>{overlayImg.src=img.src;overlay.classList.add("active");});});
-      overlay.addEventListener("click",()=>{overlay.classList.remove("active");});
-    </script>
-    <script src="../js/quiz-handler.js"></script>
-  </body>
+<section class="quick-check" data-lesson-id="printer-overview"><h2>Quick Check</h2><p class="quick-check-intro">Answer all questions correctly to mark this page complete.</p><script class="lesson-questions" type="application/json">{
+  "questions": [
+    {
+      "prompt": "Which 3D printers will you primarily use in the makerspace?",
+      "options": [
+        {
+          "text": "Prusa MK4S FDM/FFF printers"
+        },
+        {
+          "text": "Resin SLA printers"
+        },
+        {
+          "text": "CNC milling machines"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}</script></section>
+</main>
+<div class="image-overlay" id="overlay"><img id="overlay-img" src=""/></div>
+<script src="../../js/image-viewer.js"></script><script src="../../js/quiz-handler.js"></script><script src="../../js/lesson-height.js"></script></body>
 </html>
