@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <link href="content-style.css" rel="stylesheet"/>
+    <title>xTool Studio: Top Toolbar</title>
+  </head>
+
+  <body>
+    <main class="lesson-content">
+      <h2>xTool Studio: Top Toolbar</h2>
+        <p>The top toolbar contains tools for editing objects in your design.
+          This toolbar only appears when an object is selected. The tools
+          available depend on whether you select a shape, text, an image, or
+          multiple objects.</p>
+
+        <div class="media-placeholder">
+          <strong>MEDIA PLACEHOLDER:</strong>
+          Screenshot of the top toolbar with an object selected and the tools
+          below labeled.</div>
+
+        <h3>X and Y</h3>
+          <p>The X and Y values control the position of the selected object on
+            the canvas. X controls the horizontal position and Y controls the
+            vertical position. Enter specific values when you need to position
+            an object precisely rather than dragging it into place.</p>
+
+        <h3>W and H</h3>
+          <p>W and H represent the width and height of the selected object.
+            These values allow you to set the exact dimensions of your design.
+            Check the units before entering a measurement. When the aspect ratio
+            is locked, changing one dimension scales the other proportionally.</p>
+
+        <h3>Angle</h3>
+          <p>The Angle value controls the rotation of the selected object in
+            degrees. Enter an angle to rotate a design precisely, such as
+            rotating a rectangular part 90 degrees to fit on the material.</p>
+
+        <h3>Arrange</h3>
+          <p>Arrange changes which objects appear in front of or behind other
+            objects on the canvas. This is useful when working with overlapping
+            designs. The stacking order is not the same as the laser's
+            processing order.</p>
+
+        <h3>Align</h3>
+          <p>Align helps position multiple objects relative to one another.
+            For example, you can center text horizontally within a rectangular
+            sign or line up the edges of several shapes.</p>
+
+        <h3>Adjust</h3>
+          <p>Adjust allows you to change image properties such as brightness
+            and contrast. These adjustments can help prepare a photograph or
+            other image for engraving. They do not directly change the laser's
+            power or speed.</p>
+
+        <h3>Cutout</h3>
+          <p>Cutout removes unwanted portions of an image, such as the background
+            around a subject. This edits the image itself; it does not assign
+            a Cut operation to the laser.</p>
+
+        <h3>Crop</h3>
+          <p>Crop allows you to keep a selected region of an image and remove
+            the surrounding area. This is useful when you want to engrave only
+            a portion of a photograph or other image.</p>
+
+        <h3>Trace</h3>
+          <p>Trace creates vector paths from a bitmap image, such as a PNG or
+            JPG logo. These paths can be used for cutting or scoring once the
+            appropriate processing operation has been assigned. Always inspect
+            the traced paths for unwanted lines before processing.</p>
+
+        <h3>Other Tools</h3>
+          <p>Additional editing tools become available depending on the type
+            and number of objects selected. These may include grouping,
+            flipping, and offsetting objects. You are encouraged to explore
+            these tools as needed.</p>
+
+      <section class="quick-check" data-lesson-id="xtool-studio-top-toolbar">
+        <h2>Quick Check</h2>
+          <p class="quick-check-intro">Answer all questions correctly to mark this page complete.</p>
+          <script class="lesson-questions" type="application/json">{
+            "questions": [{
+              "prompt": "You imported a design and need it to be exactly 100 mm wide before cutting it. Which toolbar values should you use?",
+              "options": [
+                {"text": "X and Y"},
+                {"text": "W and H"},
+                {"text": "Angle"}],
+              "correct": 1}, {
+              "prompt": "You imported a PNG logo and want to cut along its outline. Which tool can create vector paths from the image?",
+              "options": [
+                {"text": "Crop"},
+                {"text": "Adjust"},
+                {"text": "Trace"}],
+              "correct": 2}]}
+          </script>
+      </section>
+    </main>
+
+    <div class="image-overlay" id="overlay">
+      <img alt="Expanded lesson image" id="overlay-img" src=""/></div>
+    <script src="../../js/image-viewer.js"></script>
+    <script src="../../js/quiz-handler.js"></script>
+    <script src="../../js/lesson-height.js"></script>
+  </body>
+</html>

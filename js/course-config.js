@@ -52,14 +52,14 @@
         "xtool-studio-initial-setup",
         "xtool-studio-basic-workflow",
         "xtool-studio-left-toolbar",
+        "xtool-studio-top-toolbar",
         "xtool-studio-right-panel"
       ],
       "p2s": [
         "p2s-introduction",
         "p2s-main-components",
         "p2s-safety",
-        "p2s-flat-stock",
-        "p2s-round-stock"
+        "p2s-flat-stock"
       ],
       "design": [
         "laser-design-introduction",

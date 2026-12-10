@@ -17,16 +17,17 @@
         <div class="media-placeholder">
           <strong>MEDIA PLACEHOLDER:</strong>
           Screenshot of the right panel with Device, Processing Mode, Material,
-          Process Type, Power, Speed, and Passes labeled.</div>
+          Processing Type, One-click set, Power, Speed, Passes, Lines per cm,
+          Preview, and Process labeled.</div>
 
         <h3>Device</h3>
           <p>First, confirm that the <strong>xTool P2S</strong> is selected and
             connected.</p>
 
         <h3>Processing Mode</h3>
-          <p>For normal flat material, use <strong>Process on Slats</strong>. Other
-            modes are intended for special situations or accessories such as rotary
-            engraving.</p>
+          <p>For flat stock resting on the honeycomb panel, select
+            <strong>Honeycomb panel</strong> in the Mode menu. Use this mode for
+            all jobs in this introductory training.</p>
 
         <h3>Material</h3>
           <p>Select the material that matches what you have placed in the machine.
@@ -37,10 +38,27 @@
             thickness.</strong> If you are unsure what a material is, do not process
             it.</p>
 
+          <div class="note">
+            <p><strong>Important:</strong> Never process highly flammable
+              materials. The heat from the laser can ignite these materials and
+              cause a serious fire. Only use materials approved for laser
+              processing in the MakerSpace. If you are unsure whether a material
+              is safe, ask a staff member before processing it.</p></div>
+
         <h3>Processing Type</h3>
           <p>After selecting an object, choose whether it will be
             <strong>Cut</strong>, <strong>Scored</strong>, or
             <strong>Engraved</strong>.</p>
+
+        <h3>One-click set</h3>
+          <p>The <strong>One-click set</strong> tool allows you to select a
+            recommended processing preset for the selected material and processing
+            type. For most basic projects, this will provide appropriate settings
+            without needing to enter each value manually.</p>
+          <p>These settings can be fine-tuned if needed. Always verify the preset
+            matches the actual material and its thickness. If adjustments are
+            necessary, ask a staff member for guidance before testing them on a
+            scrap piece of the same approved material.</p>
 
         <h3>Power</h3>
           <p>Power controls how much laser energy is delivered to the material.
@@ -62,6 +80,26 @@
             an incorrect material, poor setup, or another issue may be the actual
             cause.</p>
 
+        <h3>Lines per cm</h3>
+          <p>When <strong>Engrave</strong> is selected, the Lines per cm setting
+            controls the number of engraving lines the laser makes across one
+            centimeter of material. A higher value places the lines closer
+            together, which can produce finer detail but also increases processing
+            time and the heat delivered to the material.</p>
+          <p>A lower value spaces the lines farther apart, which may produce a
+            coarser engraving. Start with the recommended material preset rather
+            than assuming that a higher value will always produce a better
+            result.</p>
+
+        <h3>Preview</h3>
+          <p>The <strong>Preview</strong> tool allows you to see an approximate
+            representation of how the design will appear on the material before
+            processing. Use it to check the expected appearance of your design and
+            confirm that the intended objects and operations are included.</p>
+          <p>The preview is an estimate of the result, not a guarantee of the
+            finished appearance or a substitute for checking the material and
+            processing settings.</p>
+
         <h3>Process</h3>
           <p>The <strong>Process</strong> button takes you to the final processing
             preview. Always inspect this preview before starting the machine.</p>
@@ -71,12 +109,24 @@
           <p class="quick-check-intro">Answer all questions correctly to mark this page complete.</p>
           <script class="lesson-questions" type="application/json">{
             "questions": [{
-              "prompt": "If a cut does not go completely through the material, what is the best first response?",
+              "prompt": "You have selected an approved material and want to engrave a design. What is the best starting point for the processing settings?",
               "options": [
-                {"text": "Immediately double the number of passes"},
-                {"text": "Check the material, setup, focus/measurement, and settings before changing anything"},
-                {"text": "Run the same job repeatedly until it cuts through"}],
-              "correct": 1}]}
+                {"text": "Set the power to its maximum value"},
+                {"text": "Use One-click set to apply the recommended settings, then verify them"},
+                {"text": "Use the settings from the last project, regardless of the material"}],
+              "correct": 1}, {
+              "prompt": "What happens when you increase Lines per cm while keeping the other engraving settings the same?",
+              "options": [
+                {"text": "The engraving lines are closer together and more heat is delivered to the material"},
+                {"text": "The engraving lines are farther apart"},
+                {"text": "The overall dimensions of the design increase"}],
+              "correct": 0}, {
+              "prompt": "Your design looks correct in Preview, but the material is highly flammable. What should you do?",
+              "options": [
+                {"text": "Process it because the preview looks correct"},
+                {"text": "Process it at a lower power setting"},
+                {"text": "Do not process it; choose an approved, safe material instead"}],
+              "correct": 2}]}
           </script>
       </section>
     </main>
